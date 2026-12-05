@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="b" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/><stop offset=".55" stop-color="#22D3EE"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="-9" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#A5D8FF"/>
+    </linearGradient>
+    <linearGradient id="l" x1="-9" y1="-4" x2="0" y2="9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93C5FD"/><stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="9" y2="9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <g id="c">
+      <path d="M0 -9 L9 -4.5 L0 0 L-9 -4.5 Z" fill="url(#t)" stroke="rgba(255,255,255,.85)" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M0 -6.2 L5.5 -3.6 L0 -1 L-5.5 -3.6 Z" fill="#0b1120" opacity=".65"/>
+      <path d="M-9 -4.5 L0 0 L0 9 L-9 4.5 Z" fill="url(#l)" stroke="rgba(255,255,255,.7)" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M-6.2 -3.1 L-2.2 -1 L-2.2 6.2 L-6.2 4.1 Z" fill="#0b1120" opacity=".55"/>
+      <path d="M0 0 L9 -4.5 L9 4.5 L0 9 Z" fill="url(#r)" stroke="rgba(255,255,255,.6)" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M2.2 -1 L6.2 -3.1 L6.2 4.1 L2.2 6.2 Z" fill="#0b1120" opacity=".5"/>
+    </g>
+  </defs>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="16" fill="rgba(6,12,30,.25)" stroke="url(#b)" stroke-width="2"/>
+  <use href="#c" x="32" y="21"/><use href="#c" x="21" y="38"/><use href="#c" x="43" y="38"/>
+</svg>
